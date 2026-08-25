@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — QuickDo</title>
+<meta name="description" content="QuickDo collects nothing. No account, no analytics, no ads, and no internet permission.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Instrument+Sans:wght@400;500;600;700&display=swap">
+<style>
+:root{
+  --paper:#FAFAF7; --raised:#FFFFFF; --ink:#17181C; --muted:#6E7076;
+  --rule:#E5E4DE; --accent:#3F7D58;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --paper:#131417; --raised:#1B1C21; --ink:#EDEDEA; --muted:#8E9097;
+    --rule:#2A2B31; --accent:#7FB394;
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#131417; --raised:#1B1C21; --ink:#EDEDEA; --muted:#8E9097;
+  --rule:#2A2B31; --accent:#7FB394;
+}
+*{box-sizing:border-box}
+body{
+  margin:0; background:var(--paper); color:var(--ink);
+  font-family:"Instrument Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  font-size:1.0625rem; line-height:1.66; -webkit-font-smoothing:antialiased;
+}
+.page{max-width:42rem; margin:0 auto; padding:4rem 1.5rem 6rem}
+.eyebrow{
+  font-weight:600; font-size:.72rem; letter-spacing:.16em; text-transform:uppercase;
+  color:var(--muted); margin:0 0 1rem;
+}
+h1{
+  font-family:"Instrument Serif",Georgia,serif; font-weight:400;
+  font-size:clamp(2.4rem,6vw,3.2rem); line-height:1.02; letter-spacing:-.01em;
+  margin:0 0 .6rem;
+}
+.updated{color:var(--muted); font-size:.94rem; margin:0 0 2rem}
+hr{border:0; border-top:1px solid var(--rule); margin:2.5rem 0}
+h2{
+  font-family:"Instrument Serif",Georgia,serif; font-weight:400;
+  font-size:1.72rem; line-height:1.15; letter-spacing:-.008em; margin:2.8rem 0 .8rem;
+}
+h3{font-size:1.06rem; font-weight:700; margin:2rem 0 .6rem}
+p{margin:0 0 1.05rem}
+ul{margin:0 0 1.05rem; padding-left:1.2rem}
+li{margin:.35rem 0}
+strong{font-weight:700}
+code{
+  font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-size:.86em;
+  background:var(--raised); border:1px solid var(--rule); border-radius:5px; padding:.08em .38em;
+}
+a{color:var(--ink); text-decoration:underline; text-underline-offset:.18em;
+  text-decoration-color:var(--rule); text-decoration-thickness:1.5px}
+a:hover{text-decoration-color:var(--accent)}
+.lede{
+  background:var(--raised); border:1px solid var(--rule); border-left:3px solid var(--accent);
+  border-radius:10px; padding:1.1rem 1.3rem; margin:0 0 2rem;
+}
+.lede p{margin:0}
+.tablewrap{overflow-x:auto; margin:0 0 1.4rem}
+table{border-collapse:collapse; width:100%; font-size:.95rem; min-width:34rem}
+th,td{text-align:left; padding:.66rem .8rem; border-bottom:1px solid var(--rule); vertical-align:top}
+th{font-weight:600; font-size:.78rem; letter-spacing:.08em; text-transform:uppercase; color:var(--muted)}
+footer{margin-top:3.5rem; padding-top:1.6rem; border-top:1px solid var(--rule); color:var(--muted); font-size:.94rem}
+</style>
+</head>
+<body>
+<main class="page">
+
+<p class="eyebrow">QuickDo</p>
+<h1>Privacy Policy</h1>
+<p class="updated">Last updated: 25 August 2026</p>
+
+<p>QuickDo is an offline to-do app published by Himalayan Code Works. This policy explains exactly
+what the app does and does not do with your information.</p>
+
+<div class="lede">
+<p><strong>The short version:</strong> QuickDo collects nothing. There is no account, no analytics,
+no crash reporting and no advertising. The release build does not even hold Android's
+<code>INTERNET</code> permission, so it cannot send your tasks anywhere — not by design choice
+alone, but because the operating system will not let it.</p>
+</div>
+
+<hr>
+
+<h2>What we collect</h2>
+<p><strong>Nothing.</strong> There is no sign-in, no user profile, and no server that receives
+anything.</p>
+<p>Every task, category, step, due date and reminder you create is written to a database inside the
+app's private storage on your own device. We cannot see it, and it is not backed up to us.</p>
+
+<h2>Network access</h2>
+<p>QuickDo has no network access. The Android manifest of the published app declares no
+<code>INTERNET</code> permission, which means the operating system blocks every outbound connection
+the app could attempt. Fonts, icons and all app content are bundled in the download.</p>
+<p>The only thing that leaves the app is a link you tap yourself — our website or a
+<code>mailto:</code> address on the About screen — which hands off to your browser or mail app.</p>
+
+<h2>Permissions</h2>
+<p>QuickDo asks for a permission only when a feature needs it, and each one is used for that
+purpose alone.</p>
+
+<div class="tablewrap">
+<table>
+<thead><tr><th>Permission</th><th>Why</th><th>Leaves your device?</th></tr></thead>
+<tbody>
+<tr><td>Notifications</td><td>Showing a reminder when it fires</td><td>No</td></tr>
+<tr><td>Exact alarms</td><td>Firing a reminder at the minute you set, rather than whenever the system feels like batching it</td><td>No</td></tr>
+<tr><td>Run at boot</td><td>Re-scheduling your pending reminders after a restart, so an alarm set before a reboot still fires</td><td>No</td></tr>
+<tr><td>Microphone</td><td>Optional voice input — dictating a task title or a search query, only while you hold the microphone button</td><td>See the note below</td></tr>
+<tr><td>Vibration</td><td>Haptic feedback on actions</td><td>No</td></tr>
+<tr><td>Wake lock</td><td>Keeping the device awake for the moment a reminder fires</td><td>No</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>You can withdraw any permission at any time in your device settings. QuickDo keeps working
+without them; you simply lose the feature that needed the permission.</p>
+
+<h3>A note on voice input</h3>
+<p>Dictation uses <strong>your device's own speech recognition service</strong>, not ours. On
+devices where offline recognition is available, the audio never leaves the device. On devices where
+it is not, your operating system may send the audio to its own speech provider — for example
+Google — to transcribe it, under that provider's privacy policy. QuickDo neither receives nor
+stores the audio or the transcript; it only reads the text the recogniser hands back and puts it in
+the text field.</p>
+<p>If you would rather not use it, do not tap the microphone, or deny the microphone permission.
+The rest of the app is unaffected.</p>
+
+<h2>Your backups</h2>
+<p>Settings offers <strong>Save a backup</strong> and <strong>Share a backup</strong>, which write
+your tasks to a JSON file.</p>
+<ul>
+<li><em>Save a backup</em> writes the file to a location you choose on your own device.</li>
+<li><em>Share a backup</em> hands the file to the app you pick from Android's share sheet.</li>
+</ul>
+<p>Once you share a file with another app, that file is subject to that app's privacy policy, not
+ours. We never see it either way.</p>
+<p><strong>Import a backup</strong> reads a JSON file you pick and adds those tasks to your list.
+Nothing is uploaded.</p>
+
+<h2>Children</h2>
+<p>QuickDo is not directed at children under 13 and collects no data from anyone, including
+children.</p>
+
+<h2>Data deletion</h2>
+<p>Because nothing is collected, there is nothing for us to delete. Uninstalling QuickDo removes
+the app's private storage — every task, category and reminder — from your device. Backup files you
+exported yourself are yours to keep or delete.</p>
+
+<h2>Changes to this policy</h2>
+<p>If QuickDo ever gains a feature that changes any of the above — sync, crash reporting,
+analytics — this policy will be updated before that version ships, and the "Last updated" date at
+the top will change.</p>
+
+<h2>Contact</h2>
+<p>Questions about this policy or the app:</p>
+<ul>
+<li>Email: <a href="mailto:hello@himalayancodeworks.com">hello@himalayancodeworks.com</a></li>
+<li>Web: <a href="https://himalayancodeworks.com">himalayancodeworks.com</a></li>
+</ul>
+
+<footer>QuickDo — Himalayan Code Works</footer>
+
+</main>
+</body>
+</html>
